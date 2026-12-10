@@ -3,10 +3,6 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=650&lines=Hej!+Tu+Uranium;Python+%C2%B7+JavaScript+%C2%B7+Kotlin+%C2%B7+C%23;I+build+tools+I+actually+use;Live+dashboards+for+games+and+servers" alt="typing" />
-</p>
-
-<p align="center">
   <img src="https://komarev.com/ghpvc/?username=Uranium-q2&label=Profile%20views&color=0e75b6&style=flat" alt="views" />
   <img src="https://img.shields.io/github/followers/Uranium-q2?label=Followers&style=flat&color=36bcf7" alt="followers" />
   <img src="https://img.shields.io/badge/based%20in-Poland-white?style=flat" alt="location" />
