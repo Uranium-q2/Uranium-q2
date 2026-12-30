@@ -17,7 +17,6 @@ const uranium = {
   location:  "Poland",
   languages: ["Polski", "English"],
   builds:    ["live dashboards", "Discord integrations", "Android apps", "desktop tools"],
-  stack:     ["Python", "JavaScript", "Kotlin", "C#", "Docker"],
   motto:     "If I need it, I build it.",
 };
 ```
