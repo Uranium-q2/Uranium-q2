@@ -25,28 +25,6 @@ const uranium = {
 > [!TIP]
 > Found a bug or have an idea for one of my projects? Open an issue, I read them all.
 
----
-
-### Projects
-
-| Project | What it does | Stack |
-|---|---|---|
-| [**ETS2 Super Dashboard**](https://github.com/Uranium-q2/ets2prodashboard) | Live truck dashboard for Euro Truck Simulator 2 in any browser: SVG gauges, warning lights, active job panel | Python · Flask · SVG · Docker |
-| [**Web Task Manager**](https://github.com/Uranium-q2/server-view) | Server monitor styled like the Windows Task Manager *Performance* tab, with Discord login | Node.js · JavaScript · Docker |
-| [**Samsung TV Remote**](https://github.com/Uranium-q2/samsung-tv-remote-android) | Android remote for Samsung Tizen TVs over WiFi, finds the TV on the network by itself | Kotlin · Jetpack Compose |
-| [**Task Manager Rich Presence**](https://github.com/Uranium-q2/task-manager-discord-rich-presence) | Shows your PC's live stats as a Discord status | Python |
-| [**Speech to Text**](https://github.com/Uranium-q2/speech-to-text) | Desktop speech-to-text app with a translation service | C# · Python |
-
----
-
-### Tech stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,flask,js,nodejs,html,css,kotlin,androidstudio,cs,docker,linux,git,vscode&perline=13" alt="skills" />
-</p>
-
----
-
 ### GitHub stats
 
 <p align="center">
